@@ -1,5 +1,5 @@
 <template>
-  <div class="flex flex-col items-center gap-1 p-1 bg-shade-7 border border-shade-2">
+  <div class="bg-shade-7 border-shade-2 flex flex-col items-center gap-1 border p-1">
     <div class="flex justify-between gap-4 text-xs">
       <div>{{ atom.number }}</div>
       <div>{{ format(atom.mass, { minDigits: 3, maxDigits: 3 }) }}</div>

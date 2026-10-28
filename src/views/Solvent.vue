@@ -5,9 +5,9 @@
         <TableRow>
           <TableHead>Name</TableHead>
           <TableHead class="w-[5.25rem] min-w-[5.25rem] text-right">
-            <div class="px-2 border-x border-transparent">Mass</div>
+            <div class="border-x border-transparent px-2">Mass</div>
           </TableHead>
-          <TableHead class="w-[7.50rem] min-w-[7.50rem] text-right hidden sm:table-cell">
+          <TableHead class="hidden w-[7.50rem] min-w-[7.50rem] text-right sm:table-cell">
             Concentration
           </TableHead>
           <TableHead class="w-[7.50rem] min-w-[7.50rem] text-right">Osmolarity</TableHead>
@@ -26,7 +26,7 @@
               suffix=" g"
             />
           </TableCell>
-          <TableCell class="text-right hidden sm:table-cell">
+          <TableCell class="hidden text-right sm:table-cell">
             {{ format(mixture.concentration(volume)) }} g/l
           </TableCell>
           <TableCell class="text-right" :title="title(mixture)">
@@ -43,12 +43,12 @@
             </Button>
           </TableCell>
         </TableRow>
-        <TableRow class="border-t-2 border-shade-4">
+        <TableRow class="border-shade-4 border-t-2">
           <TableCell>Total</TableCell>
           <TableCell class="text-right">
-            <div class="px-2 border-x border-transparent">{{ format(solvent.mass) }} g</div>
+            <div class="border-x border-transparent px-2">{{ format(solvent.mass) }} g</div>
           </TableCell>
-          <TableCell class="text-right hidden sm:table-cell">
+          <TableCell class="hidden text-right sm:table-cell">
             {{ format(solvent.concentration(volume)) }} g/l
           </TableCell>
           <TableCell class="text-right">

@@ -7,7 +7,7 @@
           <TableHead class="text-right">
             <Link :href="osmolarityPdf">Osmolality</Link>
           </TableHead>
-          <TableHead class="text-right hidden sm:table-cell">
+          <TableHead class="hidden text-right sm:table-cell">
             <Link href="https://kg-m3.com">Density</Link>
           </TableHead>
           <TableHead class="text-right">Osmolarity</TableHead>
@@ -17,7 +17,7 @@
         <TableRow v-for="item in data">
           <TableCell>{{ item.name }}</TableCell>
           <TableCell class="text-right">{{ format(item.osmolality) }} mOsm/kg</TableCell>
-          <TableCell class="text-right hidden sm:table-cell">
+          <TableCell class="hidden text-right sm:table-cell">
             {{ format(item.density, { minDigits: 2, maxDigits: 2 }) }} kg/l
           </TableCell>
           <TableCell class="text-right">

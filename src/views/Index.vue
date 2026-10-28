@@ -1,7 +1,7 @@
 <template>
-  <Form class="max-w-screen-sm mx-auto p-4">
+  <Form class="mx-auto max-w-screen-sm p-4">
     <div class="flex flex-col items-center gap-4">
-      <Logo class="size-8 text-shade-1" />
+      <Logo class="text-shade-1 size-8" />
       <div>
         A companion web app for the
         <Link href="https://www.smolka.dev/posts/the-bottle">bottle post</Link>.
@@ -20,7 +20,7 @@
       />
     </FormItem>
 
-    <h1 class="flex justify-between items-center gap-4">
+    <h1 class="flex items-center justify-between gap-4">
       Carbohydrates
       <CarbohydrateDialog>
         <template #trigger>
@@ -49,7 +49,7 @@
       </Carbohydrate>
     </div>
 
-    <h1 class="flex justify-between items-center gap-4">
+    <h1 class="flex items-center justify-between gap-4">
       Electrolytes
       <ElectrolyteDialog>
         <template #trigger>
@@ -61,7 +61,7 @@
     </h1>
     <Solvent :solvent="bottle.electrolytes" :volume="bottle.volume" />
 
-    <div class="flex flex-wrap justify-center gap-8 mx-auto">
+    <div class="mx-auto flex flex-wrap justify-center gap-8">
       <Electrolyte
         v-for="atom of [Atom.sodium, Atom.potassium, Atom.magnesium]"
         :atom="atom"

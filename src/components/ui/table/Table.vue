@@ -1,5 +1,5 @@
 <template>
-  <table :class="cn('w-full font-feature-tnum', props.class)">
+  <table :class="cn('font-feature-tnum w-full', props.class)">
     <slot />
   </table>
 </template>
